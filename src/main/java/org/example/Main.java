@@ -52,6 +52,11 @@ public class Main {
 
             System.out.print("Weitere Rechnung? (ja/nein): ");
             String weiter = scanner.next();
+
+            if (weiter.equalsIgnoreCase("nein")) {
+                System.out.println("Taschenrechner beendet. Auf Wiedersehen!");
+                break;
+            }
         }
     } // nein ausgabe bei weitere rechnung geht nicht
 }
