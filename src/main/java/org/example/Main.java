@@ -58,5 +58,5 @@ public class Main {
                 break;
             }
         }
-    } // nein ausgabe bei weitere rechnung geht nicht
+    } //
 }
