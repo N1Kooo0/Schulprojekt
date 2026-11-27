@@ -5,9 +5,9 @@ import java.util.Scanner;
 public class Main {
     static void main() {
 
-        while (true) {
+        Scanner scanner = new Scanner(System.in);
 
-            Scanner scanner = new Scanner(System.in);
+        while (true) {
 
             System.out.println("=== Taschenrechner ===");
 
@@ -50,13 +50,23 @@ public class Main {
 
             }
 
-            System.out.print("Weitere Rechnung? (ja/nein): ");
-            String weiter = scanner.next();
+            // Abfrage wiederholen, bis "ja" oder "nein" eingegeben wird
+            String weiter;
+            while (true) {
+                System.out.print("Weitere Rechnung? (ja/nein): ");
+                weiter = scanner.next();
+
+                if (weiter.equalsIgnoreCase("ja") || weiter.equalsIgnoreCase("nein")) {
+                    break;
+                }
+
+                System.out.println("Bitte nur \"ja\" oder \"nein\" eingeben!");
+            }
 
             if (weiter.equalsIgnoreCase("nein")) {
                 System.out.println("Taschenrechner beendet. Auf Wiedersehen!");
                 break;
             }
         }
-    } //
+    }
 }
